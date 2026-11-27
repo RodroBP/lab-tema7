@@ -1,4 +1,4 @@
-package com;
+package com.lab;
 
 public class Figuras {
     
