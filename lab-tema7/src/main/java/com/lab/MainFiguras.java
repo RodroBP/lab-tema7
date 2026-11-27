@@ -7,7 +7,8 @@ public class MainFiguras {
         List<Figura> figuras = List.of(
             new Circulo(5),
             new Rectangulo(4, 6),
-            new Triangulo(3, 8)
+            new Triangulo(3, 8),
+            new Trapecio(6, 2, 4)
         );
         new ReporteAreas().imprimir(figuras);
     }
